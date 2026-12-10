@@ -1,0 +1,378 @@
+{
+  "redirects": [
+    {
+      "source": "/assets/pages/pricing.html",
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/setup.html",
+      "destination": "/setup",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/sports.html",
+      "destination": "/sports",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/faq.html",
+      "destination": "/faq",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/iptv-uk.html",
+      "destination": "/iptv-uk",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/services.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-avengers-doomsday.html",
+      "destination": "/movie/avengers-doomsday",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-dune-part-three.html",
+      "destination": "/movie/dune-part-three",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-the-odyssey.html",
+      "destination": "/movie/the-odyssey",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-spider-man-brand-new-day.html",
+      "destination": "/movie/spider-man-brand-new-day",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-dune-part-two.html",
+      "destination": "/movie/dune-part-two",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-the-batman.html",
+      "destination": "/movie/the-batman",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-top-gun-maverick.html",
+      "destination": "/movie/top-gun-maverick",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-avatar-the-way-of-water.html",
+      "destination": "/movie/avatar-the-way-of-water",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-inside-out-2.html",
+      "destination": "/movie/inside-out-2",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-moana-2.html",
+      "destination": "/movie/moana-2",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-the-super-mario-bros-movie.html",
+      "destination": "/movie/the-super-mario-bros-movie",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-kung-fu-panda-4.html",
+      "destination": "/movie/kung-fu-panda-4",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-best-iptv-uk-guide.html",
+      "destination": "/blog/best-iptv-uk-guide",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-iptv-firestick-setup-guide.html",
+      "destination": "/blog/iptv-firestick-setup-guide",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-iptv-smart-tv-setup.html",
+      "destination": "/blog/iptv-smart-tv-setup",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-how-to-fix-iptv-buffering.html",
+      "destination": "/blog/how-to-fix-iptv-buffering",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-trending-movies.html",
+      "destination": "/blog/trending-movies",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-christmas-offer.html",
+      "destination": "/blog/christmas-offer",
+      "permanent": true
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/setup/",
+      "destination": "/setup",
+      "permanent": true
+    },
+    {
+      "source": "/sports/",
+      "destination": "/sports",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/faq/",
+      "destination": "/faq",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/iptv-uk/",
+      "destination": "/iptv-uk",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/movie/avengers-doomsday/",
+      "destination": "/movie/avengers-doomsday",
+      "permanent": true
+    },
+    {
+      "source": "/movie/dune-part-three/",
+      "destination": "/movie/dune-part-three",
+      "permanent": true
+    },
+    {
+      "source": "/movie/the-odyssey/",
+      "destination": "/movie/the-odyssey",
+      "permanent": true
+    },
+    {
+      "source": "/movie/spider-man-brand-new-day/",
+      "destination": "/movie/spider-man-brand-new-day",
+      "permanent": true
+    },
+    {
+      "source": "/movie/dune-part-two/",
+      "destination": "/movie/dune-part-two",
+      "permanent": true
+    },
+    {
+      "source": "/movie/the-batman/",
+      "destination": "/movie/the-batman",
+      "permanent": true
+    },
+    {
+      "source": "/movie/top-gun-maverick/",
+      "destination": "/movie/top-gun-maverick",
+      "permanent": true
+    },
+    {
+      "source": "/movie/avatar-the-way-of-water/",
+      "destination": "/movie/avatar-the-way-of-water",
+      "permanent": true
+    },
+    {
+      "source": "/movie/inside-out-2/",
+      "destination": "/movie/inside-out-2",
+      "permanent": true
+    },
+    {
+      "source": "/movie/moana-2/",
+      "destination": "/movie/moana-2",
+      "permanent": true
+    },
+    {
+      "source": "/movie/the-super-mario-bros-movie/",
+      "destination": "/movie/the-super-mario-bros-movie",
+      "permanent": true
+    },
+    {
+      "source": "/movie/kung-fu-panda-4/",
+      "destination": "/movie/kung-fu-panda-4",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-iptv-uk-guide/",
+      "destination": "/blog/best-iptv-uk-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-firestick-setup-guide/",
+      "destination": "/blog/iptv-firestick-setup-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smart-tv-setup/",
+      "destination": "/blog/iptv-smart-tv-setup",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-fix-iptv-buffering/",
+      "destination": "/blog/how-to-fix-iptv-buffering",
+      "permanent": true
+    },
+    {
+      "source": "/blog/trending-movies/",
+      "destination": "/blog/trending-movies",
+      "permanent": true
+    },
+    {
+      "source": "/blog/christmas-offer/",
+      "destination": "/blog/christmas-offer",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/pricing",
+      "destination": "/assets/pages/pricing.html"
+    },
+    {
+      "source": "/setup",
+      "destination": "/assets/pages/setup.html"
+    },
+    {
+      "source": "/sports",
+      "destination": "/assets/pages/sports.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/assets/pages/blog.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/assets/pages/faq.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/assets/pages/contact.html"
+    },
+    {
+      "source": "/iptv-uk",
+      "destination": "/assets/pages/iptv-uk.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/assets/pages/services.html"
+    },
+    {
+      "source": "/movie/avengers-doomsday",
+      "destination": "/assets/pages/movie-avengers-doomsday.html"
+    },
+    {
+      "source": "/movie/dune-part-three",
+      "destination": "/assets/pages/movie-dune-part-three.html"
+    },
+    {
+      "source": "/movie/the-odyssey",
+      "destination": "/assets/pages/movie-the-odyssey.html"
+    },
+    {
+      "source": "/movie/spider-man-brand-new-day",
+      "destination": "/assets/pages/movie-spider-man-brand-new-day.html"
+    },
+    {
+      "source": "/movie/dune-part-two",
+      "destination": "/assets/pages/movie-dune-part-two.html"
+    },
+    {
+      "source": "/movie/the-batman",
+      "destination": "/assets/pages/movie-the-batman.html"
+    },
+    {
+      "source": "/movie/top-gun-maverick",
+      "destination": "/assets/pages/movie-top-gun-maverick.html"
+    },
+    {
+      "source": "/movie/avatar-the-way-of-water",
+      "destination": "/assets/pages/movie-avatar-the-way-of-water.html"
+    },
+    {
+      "source": "/movie/inside-out-2",
+      "destination": "/assets/pages/movie-inside-out-2.html"
+    },
+    {
+      "source": "/movie/moana-2",
+      "destination": "/assets/pages/movie-moana-2.html"
+    },
+    {
+      "source": "/movie/the-super-mario-bros-movie",
+      "destination": "/assets/pages/movie-the-super-mario-bros-movie.html"
+    },
+    {
+      "source": "/movie/kung-fu-panda-4",
+      "destination": "/assets/pages/movie-kung-fu-panda-4.html"
+    },
+    {
+      "source": "/blog/best-iptv-uk-guide",
+      "destination": "/assets/pages/blog-best-iptv-uk-guide.html"
+    },
+    {
+      "source": "/blog/iptv-firestick-setup-guide",
+      "destination": "/assets/pages/blog-iptv-firestick-setup-guide.html"
+    },
+    {
+      "source": "/blog/iptv-smart-tv-setup",
+      "destination": "/assets/pages/blog-iptv-smart-tv-setup.html"
+    },
+    {
+      "source": "/blog/how-to-fix-iptv-buffering",
+      "destination": "/assets/pages/blog-how-to-fix-iptv-buffering.html"
+    },
+    {
+      "source": "/blog/trending-movies",
+      "destination": "/assets/pages/blog-trending-movies.html"
+    },
+    {
+      "source": "/blog/christmas-offer",
+      "destination": "/assets/pages/blog-christmas-offer.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/assets/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/assets/robots.txt"
+    }
+  ]
+}
