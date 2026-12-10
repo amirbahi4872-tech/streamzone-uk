@@ -1,10 +1,10 @@
 # StreamZone UK
 
-UK IPTV subscription website — multi-page, Netflix-style (near-black + Netflix red), SEO-ready.
+UK Firestick Subscription website — multi-page, Netflix-style (near-black + Netflix red), SEO-ready.
 
 ## Pages
 - Home, Pricing, Setup, Sports, Blog, FAQ, Contact
-- Country page: IPTV UK
+- Country page: Firestick Subscription UK
 - Services page
 - 8 movie pages + 4 cartoon pages, each with its own trailer
 - 6 blog guides

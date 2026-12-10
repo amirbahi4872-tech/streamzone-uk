@@ -1,6 +1,31 @@
 {
   "redirects": [
     {
+      "source": "/blog/how-to-fix-iptv-buffering",
+      "destination": "/blog/how-to-fix-firestick-subscription-buffering",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-smart-tv-setup",
+      "destination": "/blog/firestick-subscription-smart-tv-setup",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iptv-firestick-setup-guide",
+      "destination": "/blog/firestick-setup-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-iptv-uk-guide",
+      "destination": "/blog/best-firestick-subscription-uk-guide",
+      "permanent": true
+    },
+    {
+      "source": "/iptv-uk",
+      "destination": "/firestick-subscription-uk",
+      "permanent": true
+    },
+    {
       "source": "/assets/pages/pricing.html",
       "destination": "/pricing",
       "permanent": true
@@ -32,7 +57,7 @@
     },
     {
       "source": "/assets/pages/iptv-uk.html",
-      "destination": "/iptv-uk",
+      "destination": "/firestick-subscription-uk",
       "permanent": true
     },
     {
@@ -102,22 +127,22 @@
     },
     {
       "source": "/assets/pages/blog-best-iptv-uk-guide.html",
-      "destination": "/blog/best-iptv-uk-guide",
+      "destination": "/blog/best-firestick-subscription-uk-guide",
       "permanent": true
     },
     {
       "source": "/assets/pages/blog-iptv-firestick-setup-guide.html",
-      "destination": "/blog/iptv-firestick-setup-guide",
+      "destination": "/blog/firestick-setup-guide",
       "permanent": true
     },
     {
       "source": "/assets/pages/blog-iptv-smart-tv-setup.html",
-      "destination": "/blog/iptv-smart-tv-setup",
+      "destination": "/blog/firestick-subscription-smart-tv-setup",
       "permanent": true
     },
     {
       "source": "/assets/pages/blog-how-to-fix-iptv-buffering.html",
-      "destination": "/blog/how-to-fix-iptv-buffering",
+      "destination": "/blog/how-to-fix-firestick-subscription-buffering",
       "permanent": true
     },
     {
@@ -161,8 +186,8 @@
       "permanent": true
     },
     {
-      "source": "/iptv-uk/",
-      "destination": "/iptv-uk",
+      "source": "/firestick-subscription-uk/",
+      "destination": "/firestick-subscription-uk",
       "permanent": true
     },
     {
@@ -231,23 +256,23 @@
       "permanent": true
     },
     {
-      "source": "/blog/best-iptv-uk-guide/",
-      "destination": "/blog/best-iptv-uk-guide",
+      "source": "/blog/best-firestick-subscription-uk-guide/",
+      "destination": "/blog/best-firestick-subscription-uk-guide",
       "permanent": true
     },
     {
-      "source": "/blog/iptv-firestick-setup-guide/",
-      "destination": "/blog/iptv-firestick-setup-guide",
+      "source": "/blog/firestick-setup-guide/",
+      "destination": "/blog/firestick-setup-guide",
       "permanent": true
     },
     {
-      "source": "/blog/iptv-smart-tv-setup/",
-      "destination": "/blog/iptv-smart-tv-setup",
+      "source": "/blog/firestick-subscription-smart-tv-setup/",
+      "destination": "/blog/firestick-subscription-smart-tv-setup",
       "permanent": true
     },
     {
-      "source": "/blog/how-to-fix-iptv-buffering/",
-      "destination": "/blog/how-to-fix-iptv-buffering",
+      "source": "/blog/how-to-fix-firestick-subscription-buffering/",
+      "destination": "/blog/how-to-fix-firestick-subscription-buffering",
       "permanent": true
     },
     {
@@ -287,7 +312,7 @@
       "destination": "/assets/pages/contact.html"
     },
     {
-      "source": "/iptv-uk",
+      "source": "/firestick-subscription-uk",
       "destination": "/assets/pages/iptv-uk.html"
     },
     {
@@ -343,19 +368,19 @@
       "destination": "/assets/pages/movie-kung-fu-panda-4.html"
     },
     {
-      "source": "/blog/best-iptv-uk-guide",
+      "source": "/blog/best-firestick-subscription-uk-guide",
       "destination": "/assets/pages/blog-best-iptv-uk-guide.html"
     },
     {
-      "source": "/blog/iptv-firestick-setup-guide",
+      "source": "/blog/firestick-setup-guide",
       "destination": "/assets/pages/blog-iptv-firestick-setup-guide.html"
     },
     {
-      "source": "/blog/iptv-smart-tv-setup",
+      "source": "/blog/firestick-subscription-smart-tv-setup",
       "destination": "/assets/pages/blog-iptv-smart-tv-setup.html"
     },
     {
-      "source": "/blog/how-to-fix-iptv-buffering",
+      "source": "/blog/how-to-fix-firestick-subscription-buffering",
       "destination": "/assets/pages/blog-how-to-fix-iptv-buffering.html"
     },
     {
