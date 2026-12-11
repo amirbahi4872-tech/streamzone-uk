@@ -284,6 +284,66 @@
       "source": "/blog/christmas-offer/",
       "destination": "/blog/christmas-offer",
       "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-violent-night-2.html",
+      "destination": "/movie/violent-night-2",
+      "permanent": true
+    },
+    {
+      "source": "/movie/violent-night-2/",
+      "destination": "/movie/violent-night-2",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-hunger-games-sunrise-on-the-reaping.html",
+      "destination": "/movie/hunger-games-sunrise-on-the-reaping",
+      "permanent": true
+    },
+    {
+      "source": "/movie/hunger-games-sunrise-on-the-reaping/",
+      "destination": "/movie/hunger-games-sunrise-on-the-reaping",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-godzilla-minus-zero.html",
+      "destination": "/movie/godzilla-minus-zero",
+      "permanent": true
+    },
+    {
+      "source": "/movie/godzilla-minus-zero/",
+      "destination": "/movie/godzilla-minus-zero",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-hexed.html",
+      "destination": "/movie/hexed",
+      "permanent": true
+    },
+    {
+      "source": "/movie/hexed/",
+      "destination": "/movie/hexed",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-spider-man-beyond-the-spider-verse.html",
+      "destination": "/movie/spider-man-beyond-the-spider-verse",
+      "permanent": true
+    },
+    {
+      "source": "/movie/spider-man-beyond-the-spider-verse/",
+      "destination": "/movie/spider-man-beyond-the-spider-verse",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-avengers-assemble.html",
+      "destination": "/movie/avengers-assemble",
+      "permanent": true
+    },
+    {
+      "source": "/movie/avengers-assemble/",
+      "destination": "/movie/avengers-assemble",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -390,6 +450,30 @@
     {
       "source": "/blog/christmas-offer",
       "destination": "/assets/pages/blog-christmas-offer.html"
+    },
+    {
+      "source": "/movie/violent-night-2",
+      "destination": "/assets/pages/movie-violent-night-2.html"
+    },
+    {
+      "source": "/movie/hunger-games-sunrise-on-the-reaping",
+      "destination": "/assets/pages/movie-hunger-games-sunrise-on-the-reaping.html"
+    },
+    {
+      "source": "/movie/godzilla-minus-zero",
+      "destination": "/assets/pages/movie-godzilla-minus-zero.html"
+    },
+    {
+      "source": "/movie/hexed",
+      "destination": "/assets/pages/movie-hexed.html"
+    },
+    {
+      "source": "/movie/spider-man-beyond-the-spider-verse",
+      "destination": "/assets/pages/movie-spider-man-beyond-the-spider-verse.html"
+    },
+    {
+      "source": "/movie/avengers-assemble",
+      "destination": "/assets/pages/movie-avengers-assemble.html"
     },
     {
       "source": "/sitemap.xml",
