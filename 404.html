@@ -23,7 +23,20 @@ main{padding:70px 0 80px;text-align:center}h1{font-size:clamp(2rem,5vw,3rem);fon
 p{color:var(--muted);max-width:520px;margin:0 auto 26px}
 .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 footer{border-top:1px solid #262626;background:#0d0d0d;padding:28px 0;color:#8c8c8c;font-size:.9rem}
-.stars{color:#f5c518;letter-spacing:2px}</style></head>
+.stars{color:#f5c518;letter-spacing:2px}/* hover + scroll polish */
+html{scroll-behavior:smooth}
+header{position:sticky;top:0;z-index:60;transition:top .3s ease,margin .3s ease,border-radius .3s ease,box-shadow .3s ease,background .3s ease}
+header.pill{top:10px;margin:0 14px;border:1px solid #333;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.6);background:rgba(13,13,13,.92);backdrop-filter:blur(10px)}
+header nav a{position:relative}
+header nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;border-radius:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;box-shadow:0 0 8px rgba(229,9,20,.85)}
+header nav a:hover::after{transform:scaleX(1)}
+.trust-card,.plan,.card,.event,details.faq{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.trust-card:hover,.card:hover,.event:hover,details.faq:hover{transform:translateY(-6px);border-color:rgba(229,9,20,.65);box-shadow:0 14px 30px rgba(0,0,0,.55),0 0 24px rgba(229,9,20,.35)}
+.plan:hover{transform:translateY(-8px);border-color:rgba(229,9,20,.65);box-shadow:0 16px 34px rgba(0,0,0,.55),0 0 28px rgba(229,9,20,.4)}
+.plan.pop:hover{transform:scale(1.03) translateY(-8px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 <body><header><div class="wrap hin"><a class="logo" href="/">STREAM<b>ZONE</b> UK</a><nav><a href="/">Home</a><a href="/firestick-subscription-uk">Firestick Subscription UK</a><a href="/pricing">Pricing</a><a href="/setup">Setup Guide</a><a href="/services">Services</a><a href="/sports">Sports</a><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></nav></div></header>
 <main><div class="wrap"><h1>404 — Page Not Found</h1><p>Sorry, that page does not exist on StreamZone UK. Head back home for live sport, films and series — or jump straight to our plans.</p><div class="ctas"><a class="btn" href="/">Back to Home</a><a class="btn ghost" href="/pricing">See Plans &amp; Prices</a></div></div></main>
-<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer></body></html>
+<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
+</body></html>

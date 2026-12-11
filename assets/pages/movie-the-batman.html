@@ -42,7 +42,19 @@ summary{cursor:pointer;font-weight:700;min-height:36px}
 .trailer{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
 .trailer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .trailer video{position:absolute;inset:0;width:100%;height:100%;background:#000}
-.card,.trailer{box-shadow:0 0 0 1px rgba(229,9,20,.14),0 0 24px rgba(229,9,20,.12)}</style></head>
+.card,.trailer{box-shadow:0 0 0 1px rgba(229,9,20,.14),0 0 24px rgba(229,9,20,.12)}/* hover + scroll polish */
+html{scroll-behavior:smooth}
+header{position:sticky;top:0;z-index:60;transition:top .3s ease,margin .3s ease,border-radius .3s ease,box-shadow .3s ease,background .3s ease}
+header.pill{top:10px;margin:0 14px;border:1px solid #333;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.6);background:rgba(13,13,13,.92);backdrop-filter:blur(10px)}
+header nav a{position:relative}
+header nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;border-radius:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;box-shadow:0 0 8px rgba(229,9,20,.85)}
+header nav a:hover::after{transform:scaleX(1)}
+.trust-card,.plan,.card,.event,details.faq{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.trust-card:hover,.card:hover,.event:hover,details.faq:hover{transform:translateY(-6px);border-color:rgba(229,9,20,.65);box-shadow:0 14px 30px rgba(0,0,0,.55),0 0 24px rgba(229,9,20,.35)}
+.plan:hover{transform:translateY(-8px);border-color:rgba(229,9,20,.65);box-shadow:0 16px 34px rgba(0,0,0,.55),0 0 28px rgba(229,9,20,.4)}
+.plan.pop:hover{transform:scale(1.03) translateY(-8px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 <body><header><div class="wrap hin"><a class="logo" href="/">STREAM<b>ZONE</b> UK</a><nav><a href="/">Home</a><a href="/firestick-subscription-uk">Firestick Subscription UK</a><a href="/pricing">Pricing</a><a href="/setup">Setup Guide</a><a href="/services">Services</a><a href="/sports">Sports</a><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></nav></div></header>
 <main><div class="wrap"><h1>The Batman (2022) — Official Trailer</h1>
 <div class="trailer"><video controls preload="metadata" playsinline poster="/assets/batman.jpg" src="/assets/trailers/the-batman.mp4"></video></div><p style="margin-top:12px">Player not loading? <a href="https://www.youtube.com/watch?v=mqqft2x_Aa4" target="_blank" rel="noopener" style="color:#E50914;font-weight:700">Watch the trailer on YouTube</a></p>
@@ -50,4 +62,5 @@ summary{cursor:pointer;font-weight:700;min-height:36px}
 <h2>About This Film</h2><p>Batman ventures into Gotham's underworld as the sadistic Riddler begins murdering key political figures.</p><p><strong style="color:#fff">Starring:</strong> Robert Pattinson, Zoë Kravitz, Colin Farrell, Paul Dano</p>
 <p><a class="btn" href="https://wa.me/447877815180?text=Hi%20StreamZone%20UK%2C%20I%20want%20to%20start%20my%20free%20trial" target="_blank" rel="noopener">Start Your Free Trial</a> &nbsp; <a class="btn" href="/pricing" style="background:#262626">See Plans &amp; Prices</a></p>
 <p>Trailer: official studio trailer, embedded from YouTube. Watch The Batman and thousands more films with StreamZone UK.</p></div></main>
-<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer></body></html>
+<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
+</body></html>

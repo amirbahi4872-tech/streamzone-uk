@@ -41,7 +41,20 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:10px;
 summary{cursor:pointer;font-weight:700;min-height:36px}
 .trailer{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
 .trailer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.card,.trailer{box-shadow:0 0 0 1px rgba(229,9,20,.14),0 0 24px rgba(229,9,20,.12)}</style></head>
+.card,.trailer{box-shadow:0 0 0 1px rgba(229,9,20,.14),0 0 24px rgba(229,9,20,.12)}/* hover + scroll polish */
+html{scroll-behavior:smooth}
+header{position:sticky;top:0;z-index:60;transition:top .3s ease,margin .3s ease,border-radius .3s ease,box-shadow .3s ease,background .3s ease}
+header.pill{top:10px;margin:0 14px;border:1px solid #333;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.6);background:rgba(13,13,13,.92);backdrop-filter:blur(10px)}
+header nav a{position:relative}
+header nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;border-radius:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;box-shadow:0 0 8px rgba(229,9,20,.85)}
+header nav a:hover::after{transform:scaleX(1)}
+.trust-card,.plan,.card,.event,details.faq{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.trust-card:hover,.card:hover,.event:hover,details.faq:hover{transform:translateY(-6px);border-color:rgba(229,9,20,.65);box-shadow:0 14px 30px rgba(0,0,0,.55),0 0 24px rgba(229,9,20,.35)}
+.plan:hover{transform:translateY(-8px);border-color:rgba(229,9,20,.65);box-shadow:0 16px 34px rgba(0,0,0,.55),0 0 28px rgba(229,9,20,.4)}
+.plan.pop:hover{transform:scale(1.03) translateY(-8px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 <body><header><div class="wrap hin"><a class="logo" href="/">STREAM<b>ZONE</b> UK</a><nav><a href="/">Home</a><a href="/firestick-subscription-uk">Firestick Subscription UK</a><a href="/pricing">Pricing</a><a href="/setup">Setup Guide</a><a href="/services">Services</a><a href="/sports">Sports</a><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></nav></div></header>
 <main><div class="wrap"><h1>Frequently Asked Questions</h1><p>Everything you need to know before you start watching.</p><h2>Firestick Subscription FAQs</h2><details><summary>How does the free trial work?</summary><p>Message us on WhatsApp and we activate your free trial login straight away — test everything on your own device before paying anything, no card needed.</p></details><details><summary>What does the 7-day money-back guarantee cover?</summary><p>Every paid plan. Message us on WhatsApp within 7 days of purchase and we will refund you.</p></details><details><summary>Which devices can I watch on?</summary><p>Firestick, Smart TVs, Android, iOS, Windows and Mac, with apps including Firestick Subscription Smarters Pro, TiviMate, XCIPTV and IBO Player.</p></details><details><summary>How long does setup take?</summary><p>Around 5 minutes. Claim your plan on WhatsApp, install a free player app, enter your login and press play.</p></details><details><summary>What internet speed do I need?</summary><p>About 10 Mbps for HD and 25 Mbps+ for 4K, with anti-freeze adaptive streaming.</p></details><details><summary>Is live sport and PPV included?</summary><p>Yes — Premier League, Champions League, boxing and PPV main events are included in every plan.</p></details><details><summary>How do I pay for my plan?</summary><p>Claim your plan through WhatsApp and we confirm everything with you personally in the chat.</p></details><p><a class="btn" href="https://wa.me/447877815180?text=Hi%20StreamZone%20UK%2C%20I%20have%20a%20question" target="_blank" rel="noopener">Ask Your Question on WhatsApp</a></p></div></main>
-<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer></body></html>
+<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
+</body></html>

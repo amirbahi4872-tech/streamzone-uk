@@ -38,7 +38,19 @@ p{color:var(--muted)}img{max-width:100%;border-radius:12px}
 footer{border-top:1px solid #262626;background:#0d0d0d;padding:28px 0;color:#8c8c8c;font-size:.9rem}
 details{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:12px;padding:16px 20px}
 summary{cursor:pointer;font-weight:700;min-height:36px}
-.card{box-shadow:0 0 0 1px rgba(229,9,20,.14),0 0 24px rgba(229,9,20,.12)}</style></head>
+.card{box-shadow:0 0 0 1px rgba(229,9,20,.14),0 0 24px rgba(229,9,20,.12)}/* hover + scroll polish */
+html{scroll-behavior:smooth}
+header{position:sticky;top:0;z-index:60;transition:top .3s ease,margin .3s ease,border-radius .3s ease,box-shadow .3s ease,background .3s ease}
+header.pill{top:10px;margin:0 14px;border:1px solid #333;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.6);background:rgba(13,13,13,.92);backdrop-filter:blur(10px)}
+header nav a{position:relative}
+header nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;border-radius:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;box-shadow:0 0 8px rgba(229,9,20,.85)}
+header nav a:hover::after{transform:scaleX(1)}
+.trust-card,.plan,.card,.event,details.faq{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.trust-card:hover,.card:hover,.event:hover,details.faq:hover{transform:translateY(-6px);border-color:rgba(229,9,20,.65);box-shadow:0 14px 30px rgba(0,0,0,.55),0 0 24px rgba(229,9,20,.35)}
+.plan:hover{transform:translateY(-8px);border-color:rgba(229,9,20,.65);box-shadow:0 16px 34px rgba(0,0,0,.55),0 0 28px rgba(229,9,20,.4)}
+.plan.pop:hover{transform:scale(1.03) translateY(-8px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 <body><header><div class="wrap hin"><a class="logo" href="/">STREAM<b>ZONE</b> UK</a><nav><a href="/">Home</a><a href="/firestick-subscription-uk">Firestick Subscription UK</a><a href="/pricing">Pricing</a><a href="/setup">Setup Guide</a><a href="/services">Services</a><a href="/sports">Sports</a><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></nav></div></header>
 <main><div class="wrap"><h1>Firestick Subscription Smart TV Setup: No Extra Box Needed</h1>
 <p>Got a Samsung, LG or Android TV? You may not need any extra hardware at all. Most modern smart TVs can run a player app directly — here is how StreamZone UK customers set theirs up.</p>
@@ -50,4 +62,5 @@ summary{cursor:pointer;font-weight:700;min-height:36px}
 <p>For 4K, a wired ethernet connection is the gold standard; if the TV is on Wi-Fi, keep it in the same room as the router where you can. Turn on your TV's motion-smoothing only if you like the effect — most football fans prefer it off. And in the player app, switch on automatic EPG updates so your guide is always fresh.</p>
 <h2>One Login, Every Screen</h2>
 <p>The same StreamZone UK subscription also works on your phone, tablet and Firestick, so the match can follow you from the living room to the kitchen. Setup takes about five minutes — and our WhatsApp support will happily guide you through it.</p><p style="margin-top:26px"><a class="btn" href="https://wa.me/447877815180?text=Hi%20StreamZone%20UK%2C%20I%20want%20to%20start%20my%20free%20trial" target="_blank" rel="noopener">Start Your Free Trial</a> <a class="btn wa" href="/blog">More Guides on the Blog</a></p></div></main>
-<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer></body></html>
+<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
+</body></html>

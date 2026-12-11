@@ -246,6 +246,18 @@ footer a{color:var(--muted);text-decoration:none}
   *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
   html{scroll-behavior:auto}
 }
+/* hover + scroll polish */
+html{scroll-behavior:smooth}
+header{position:sticky;top:0;z-index:60;transition:top .3s ease,margin .3s ease,border-radius .3s ease,box-shadow .3s ease,background .3s ease}
+header.pill{top:10px;margin:0 14px;border:1px solid #333;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.6);background:rgba(13,13,13,.92);backdrop-filter:blur(10px)}
+header nav a{position:relative}
+header nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;border-radius:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;box-shadow:0 0 8px rgba(229,9,20,.85)}
+header nav a:hover::after{transform:scaleX(1)}
+.trust-card,.plan,.card,.event,details.faq{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.trust-card:hover,.card:hover,.event:hover,details.faq:hover{transform:translateY(-6px);border-color:rgba(229,9,20,.65);box-shadow:0 14px 30px rgba(0,0,0,.55),0 0 24px rgba(229,9,20,.35)}
+.plan:hover{transform:translateY(-8px);border-color:rgba(229,9,20,.65);box-shadow:0 16px 34px rgba(0,0,0,.55),0 0 28px rgba(229,9,20,.4)}
+.plan.pop:hover{transform:scale(1.03) translateY(-8px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -586,5 +598,6 @@ document.getElementById("waFloat").addEventListener("click",function(){
 var mt=document.getElementById("marqueeTrack"); if(mt){ mt.innerHTML += mt.innerHTML; }
 renderMovies(); renderCartoons(); renderPlans(); renderEvents();
 </script>
+<script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
 </body>
 </html>
