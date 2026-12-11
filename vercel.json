@@ -344,6 +344,156 @@
       "source": "/movie/avengers-assemble/",
       "destination": "/movie/avengers-assemble",
       "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-focker-in-law.html",
+      "destination": "/movie/focker-in-law",
+      "permanent": true
+    },
+    {
+      "source": "/movie/focker-in-law/",
+      "destination": "/movie/focker-in-law",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-ebenezer.html",
+      "destination": "/movie/ebenezer",
+      "permanent": true
+    },
+    {
+      "source": "/movie/ebenezer/",
+      "destination": "/movie/ebenezer",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-you-can-see-everything.html",
+      "destination": "/movie/you-can-see-everything",
+      "permanent": true
+    },
+    {
+      "source": "/movie/you-can-see-everything/",
+      "destination": "/movie/you-can-see-everything",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-in-a-holidaze.html",
+      "destination": "/movie/in-a-holidaze",
+      "permanent": true
+    },
+    {
+      "source": "/movie/in-a-holidaze/",
+      "destination": "/movie/in-a-holidaze",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-the-mosquito-bowl.html",
+      "destination": "/movie/the-mosquito-bowl",
+      "permanent": true
+    },
+    {
+      "source": "/movie/the-mosquito-bowl/",
+      "destination": "/movie/the-mosquito-bowl",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-the-holiday.html",
+      "destination": "/movie/the-holiday",
+      "permanent": true
+    },
+    {
+      "source": "/movie/the-holiday/",
+      "destination": "/movie/the-holiday",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-love-actually.html",
+      "destination": "/movie/love-actually",
+      "permanent": true
+    },
+    {
+      "source": "/movie/love-actually/",
+      "destination": "/movie/love-actually",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-the-cat-in-the-hat.html",
+      "destination": "/movie/the-cat-in-the-hat",
+      "permanent": true
+    },
+    {
+      "source": "/movie/the-cat-in-the-hat/",
+      "destination": "/movie/the-cat-in-the-hat",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-the-grinch.html",
+      "destination": "/movie/the-grinch",
+      "permanent": true
+    },
+    {
+      "source": "/movie/the-grinch/",
+      "destination": "/movie/the-grinch",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/series-scrubs.html",
+      "destination": "/series/scrubs",
+      "permanent": true
+    },
+    {
+      "source": "/series/scrubs/",
+      "destination": "/series/scrubs",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/series-the-kardashians.html",
+      "destination": "/series/the-kardashians",
+      "permanent": true
+    },
+    {
+      "source": "/series/the-kardashians/",
+      "destination": "/series/the-kardashians",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/series-wednesday.html",
+      "destination": "/series/wednesday",
+      "permanent": true
+    },
+    {
+      "source": "/series/wednesday/",
+      "destination": "/series/wednesday",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/series-fallout.html",
+      "destination": "/series/fallout",
+      "permanent": true
+    },
+    {
+      "source": "/series/fallout/",
+      "destination": "/series/fallout",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/series-the-body.html",
+      "destination": "/series/the-body",
+      "permanent": true
+    },
+    {
+      "source": "/series/the-body/",
+      "destination": "/series/the-body",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/series-the-hunting-wives.html",
+      "destination": "/series/the-hunting-wives",
+      "permanent": true
+    },
+    {
+      "source": "/series/the-hunting-wives/",
+      "destination": "/series/the-hunting-wives",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -474,6 +624,66 @@
     {
       "source": "/movie/avengers-assemble",
       "destination": "/assets/pages/movie-avengers-assemble.html"
+    },
+    {
+      "source": "/movie/focker-in-law",
+      "destination": "/assets/pages/movie-focker-in-law.html"
+    },
+    {
+      "source": "/movie/ebenezer",
+      "destination": "/assets/pages/movie-ebenezer.html"
+    },
+    {
+      "source": "/movie/you-can-see-everything",
+      "destination": "/assets/pages/movie-you-can-see-everything.html"
+    },
+    {
+      "source": "/movie/in-a-holidaze",
+      "destination": "/assets/pages/movie-in-a-holidaze.html"
+    },
+    {
+      "source": "/movie/the-mosquito-bowl",
+      "destination": "/assets/pages/movie-the-mosquito-bowl.html"
+    },
+    {
+      "source": "/movie/the-holiday",
+      "destination": "/assets/pages/movie-the-holiday.html"
+    },
+    {
+      "source": "/movie/love-actually",
+      "destination": "/assets/pages/movie-love-actually.html"
+    },
+    {
+      "source": "/movie/the-cat-in-the-hat",
+      "destination": "/assets/pages/movie-the-cat-in-the-hat.html"
+    },
+    {
+      "source": "/movie/the-grinch",
+      "destination": "/assets/pages/movie-the-grinch.html"
+    },
+    {
+      "source": "/series/scrubs",
+      "destination": "/assets/pages/series-scrubs.html"
+    },
+    {
+      "source": "/series/the-kardashians",
+      "destination": "/assets/pages/series-the-kardashians.html"
+    },
+    {
+      "source": "/series/wednesday",
+      "destination": "/assets/pages/series-wednesday.html"
+    },
+    {
+      "source": "/series/fallout",
+      "destination": "/assets/pages/series-fallout.html"
+    },
+    {
+      "source": "/series/the-body",
+      "destination": "/assets/pages/series-the-body.html"
+    },
+    {
+      "source": "/series/the-hunting-wives",
+      "destination": "/assets/pages/series-the-hunting-wives.html"
     },
     {
       "source": "/sitemap.xml",

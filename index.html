@@ -32,10 +32,10 @@
 {"@type":"WebSite","@id":"https://streamzoneuk.vercel.app/#site","url":"https://streamzoneuk.vercel.app/","name":"StreamZone UK","publisher":{"@id":"https://streamzoneuk.vercel.app/#org"},"inLanguage":"en-GB"},
 {"@type":"WebPage","@id":"https://streamzoneuk.vercel.app/#home","url":"https://streamzoneuk.vercel.app/","name":"StreamZone UK | Best UK Firestick Subscription in 4K","isPartOf":{"@id":"https://streamzoneuk.vercel.app/#site"},"inLanguage":"en-GB"},
 {"@type":"Product","name":"StreamZone UK Firestick Subscription","brand":{"@id":"https://streamzoneuk.vercel.app/#org"},"description":"Firestick Subscription with 25,000+ live channels and 60,000+ films and series in HD, 4K and 8K, with EPG, catch-up TV and PPV.","offers":[
-{"@type":"Offer","name":"Basic – 1 Month","price":"19","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://streamzoneuk.vercel.app/pricing"},
-{"@type":"Offer","name":"Standard – 6 Months","price":"49","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://streamzoneuk.vercel.app/pricing"},
-{"@type":"Offer","name":"Premium – 1 Year + 2 Months Free","price":"69","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://streamzoneuk.vercel.app/pricing"},
-{"@type":"Offer","name":"Ultimate – 1 Year","price":"89","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://streamzoneuk.vercel.app/pricing"}]},
+{"@type":"Offer","name":"Basic – 1 Month","price":"20","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://streamzoneuk.vercel.app/pricing"},
+{"@type":"Offer","name":"Standard – 6 Months","price":"30","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://streamzoneuk.vercel.app/pricing"},
+{"@type":"Offer","name":"Premium – 1 Year + 2 Months Free","price":"45","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://streamzoneuk.vercel.app/pricing"},
+{"@type":"Offer","name":"Ultimate – 1 Year","price":"65","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://streamzoneuk.vercel.app/pricing"}]},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"How does the free trial work?","acceptedAnswer":{"@type":"Answer","text":"Message us on WhatsApp and we will activate your free trial login straight away, so you can test every channel, film and series on your own device before you pay anything."}},
 {"@type":"Question","name":"What is the 7-day money-back guarantee?","acceptedAnswer":{"@type":"Answer","text":"Every plan is covered for 7 days. If StreamZone UK is not right for you, message us on WhatsApp within 7 days of purchase and we will refund you."}},
@@ -351,6 +351,16 @@ header nav:not(.mainnav) a{padding:8px 9px;font-size:.92rem;min-height:40px}
   <div class="section" style="padding-top:8px">
     <div class="wrap">
       <div class="section-head">
+        <h2>Trending TV Series — Watch the Trailers</h2>
+        <p>The series everyone is bingeing right now. Tap any poster to watch the official trailer, and open the full details for cast and story.</p>
+      </div>
+      <div class="movie-grid" id="seriesGrid"></div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:8px">
+    <div class="wrap">
+      <div class="section-head">
         <h2>Family Favourites — Cartoons &amp; Animated Hits</h2>
         <p>Movie night for the whole family. Tap any poster to watch the official studio trailer, and open the full details for cast and story.</p>
       </div>
@@ -486,6 +496,13 @@ header nav:not(.mainnav) a{padding:8px 9px;font-size:.92rem;min-height:40px}
 <script>
 var WA = "https://wa.me/447877815180";
 var MOVIES = [
+ {slug:"focker-in-law",title:"Focker In-Law",year:"2026",genre:"Comedy",tag:"New",img:"assets/focker-in-law.jpg",alt:"The Focker family arriving with their luggage in Focker In-Law",yt:"vyISuWUWcFs",vid:"assets/trailers/focker-in-law.mp4",date:"In cinemas now",cast:"Ben Stiller, Robert De Niro, Ariana Grande",syn:"Greg Focker thought he had finally won over his father-in-law Jack Byrnes \u2014 until the next generation brings a new in-law into the family and the lie-detector tests, surveillance and holiday chaos start all over again, with Ariana Grande joining the cast."},
+ {slug:"ebenezer",title:"Ebenezer",year:"2026",genre:"Fantasy \u00b7 Christmas Drama",tag:"New",img:"assets/ebenezer.jpg",alt:"Johnny Depp as Ebenezer Scrooge laughing in a candlelit dining room in Ebenezer",yt:"D-n-lqKVr78",vid:"assets/trailers/ebenezer.mp4",date:"In cinemas now",cast:"Johnny Depp, Andrea Riseborough, Daisy Ridley, Rupert Grint",syn:"In Ti West's haunting new take on Charles Dickens' A Christmas Carol, miserly Ebenezer Scrooge is visited by the ghost of his old partner Marley and three spirits who force him to confront his past, present and future before it is too late."},
+ {slug:"you-can-see-everything",title:"You Can See Everything",year:"2026",genre:"Documentary",tag:"New",img:"assets/you-can-see-everything.jpg",alt:"Elizabeth Holmes in close-up in the A24 documentary You Can See Everything",yt:"HvW_N5p1q44",vid:"assets/trailers/you-can-see-everything.mp4",date:"In cinemas now",cast:"Elizabeth Holmes, Nathan Fielder, Lance Oppenheim",syn:"Thirty-four days before she is due to report to prison, disgraced Theranos founder Elizabeth Holmes invites Nathan Fielder and Lance Oppenheim's cameras into her life \u2014 and the result is a mind-bending portrait of performance, denial and self-mythology."},
+ {slug:"in-a-holidaze",title:"In a Holidaze",year:"2026",genre:"Romantic Comedy",tag:"New",img:"assets/in-a-holidaze.jpg",alt:"A smiling guest in a yellow ski jacket under Christmas lights in In a Holidaze",yt:"5f1H5Rk9l4o",vid:"assets/trailers/in-a-holidaze.mp4",date:"Now streaming",cast:"Maddie Ziegler, Rob Lowe, Graham Phillips",syn:"After one spectacularly bad romantic decision, Mae finds herself stuck reliving the same family Christmas vacation over and over \u2014 and has to work out what she really wants before the loop lets her go. A festive time-loop romance from Netflix."},
+ {slug:"the-mosquito-bowl",title:"The Mosquito Bowl",year:"2026",genre:"War Drama \u00b7 Sport",tag:"New",img:"assets/the-mosquito-bowl.jpg",alt:"US Marines playing American football in The Mosquito Bowl",yt:"CPFkLjHfKoc",vid:"assets/trailers/the-mosquito-bowl.mp4",date:"Now streaming",cast:"Nicholas Galitzine, Bill Skarsg\u00e5rd, Ray Nicholson",syn:"Based on the bestselling book by Buzz Bissinger, Peter Berg's film follows college football stars who enlist in the US Marines and play one legendary game on Guadalcanal in 1944, ahead of the invasion of Okinawa."},
+ {slug:"the-holiday",title:"The Holiday",year:"2006",genre:"Romantic Comedy",tag:"Christmas",img:"assets/the-holiday.jpg",alt:"Cameron Diaz dragging her suitcases through the snow in The Holiday",yt:"wk9caHO3pW0",vid:"assets/trailers/the-holiday.mp4",date:"Now streaming",cast:"Cameron Diaz, Kate Winslet, Jude Law, Jack Black",syn:"Two women on opposite sides of the Atlantic \u2014 a Los Angeles movie trailer editor and a Surrey journalist \u2014 swap houses for Christmas to escape their love lives, and each finds exactly what she was not looking for. Nancy Meyers' beloved festive romance."},
+ {slug:"love-actually",title:"Love Actually",year:"2003",genre:"Romantic Comedy",tag:"Christmas",img:"assets/love-actually.jpg",alt:"A wedding celebration in the Christmas classic Love Actually",yt:"zurEHolS0eA",vid:"assets/trailers/love-actually.mp4",date:"Now streaming",cast:"Hugh Grant, Emma Thompson, Colin Firth",syn:"In the five weeks before Christmas, ten intertwining London love stories unfold \u2014 a prime minister and his staff member, a widower and his stepson, a writer and his housekeeper \u2014 in Richard Curtis's enduring festive favourite."},
  {slug:"violent-night-2",title:"Violent Night 2",year:"2026",genre:"Action Comedy",tag:"New",img:"assets/violent-night-2.jpg",alt:"David Harbour as Santa Claus in a Christmas sweater in Violent Night 2",yt:"kQVQmRo0R0M",vid:"assets/trailers/violent-night-2.mp4",date:"In cinemas now",cast:"David Harbour, Kristen Bell, Jared Harris",syn:"Santa Claus is back. Stranded in a crumbling New Jersey mall and cut off from the North Pole, he dishes out violent justice to a ruthless crime lord \u2014 with Mrs. Claus joining the fight."},
  {slug:"hunger-games-sunrise-on-the-reaping",title:"The Hunger Games: Sunrise on the Reaping",year:"2026",genre:"Dystopian Action",tag:"New",img:"assets/hunger-games.jpg",alt:"A young tribute with a sunflower pin in The Hunger Games: Sunrise on the Reaping",yt:"lYXtL5TreOE",vid:"assets/trailers/hunger-games-sunrise-on-the-reaping.mp4",date:"In cinemas now",cast:"Joseph Zada, Mckenna Grace, Ralph Fiennes, Jennifer Lawrence",syn:"Twenty-four years before Katniss, young Haymitch Abernathy is reaped for the 50th Hunger Games \u2014 the Second Quarter Quell \u2014 in Francis Lawrence's return to Panem."},
  {slug:"godzilla-minus-zero",title:"Godzilla Minus Zero",year:"2026",genre:"Kaiju Action",tag:"New",img:"assets/godzilla-minus-zero.jpg",alt:"Godzilla towering beside a clock tower in Godzilla Minus Zero",yt:"kw0YhiqOPFg",vid:"assets/trailers/godzilla-minus-zero.mp4",date:"In cinemas now",cast:"Ryunosuke Kamiki, Minami Hamabe, Munetaka Aoki",syn:"Godzilla was not fully destroyed. Takashi Yamazaki's sequel to the Oscar-winning Minus One brings the monster back to post-war Japan \u2014 bigger and more terrifying than ever."},
@@ -505,13 +522,23 @@ var CARTOONS = [
  {slug:"kung-fu-panda-4",title:"Kung Fu Panda 4",year:"2024",genre:"Animation · Action Comedy",tag:"Family",img:"assets/kung-fu-panda-4.jpg",alt:"Po the panda leaping into action with his staff in Kung Fu Panda 4 poster art",yt:"_inKs4eeHiI",date:"Now streaming",cast:"Jack Black, Awkwafina, Viola Davis, Dustin Hoffman",syn:"Po is gearing up to become the Spiritual Leader of the Valley of Peace, but he also needs someone to take his place as Dragon Warrior — and a wicked new villain, the Chameleon, can summon villains from his past."},
  {slug:"hexed",title:"Hexed",year:"2026",genre:"Animation \u00b7 Family Fantasy",tag:"Family",img:"assets/hexed.jpg",alt:"Billie's witch boots in the magical realm of Hexe in Disney's Hexed",yt:"KXO21xZdUaM",vid:"assets/trailers/hexed.mp4",date:"In cinemas now",cast:"Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins",syn:"Disney's newest animated adventure: impulsive teenager Billie Doe discovers secret magical abilities that hurtle her into Hexe, a vast witch realm full of wonder and family secrets."},
  {slug:"spider-man-beyond-the-spider-verse",title:"Spider-Man: Beyond the Spider-Verse",year:"2027",genre:"Animation \u00b7 Superhero",tag:"New",img:"assets/spider-verse.jpg",alt:"Miles Morales held captive in Spider-Man: Beyond the Spider-Verse",yt:"mhqmZsCiAEA",vid:"assets/trailers/spider-man-beyond-the-spider-verse.mp4",date:"In cinemas 18 June 2027",cast:"Shameik Moore, Hailee Steinfeld, Oscar Isaac, Jharrel Jerome",syn:"Miles Morales is trapped on Earth-42, hunted by Miguel O'Hara's Spider Society and face to face with the Prowler in the final chapter of the Spider-Verse trilogy."},
- {slug:"avengers-assemble",title:"Avengers Assemble",year:"2013",genre:"Animation \u00b7 Superhero Series",tag:"Family",img:"assets/avengers-assemble.jpg",alt:"Captain America in Marvel's Avengers Assemble animated series",yt:"30Gy8Q8wQMo",vid:"assets/trailers/avengers-assemble.mp4",date:"Now streaming",cast:"Adrian Pasdar, Fred Tatasciore, Roger Craig Smith, Travis Willingham",syn:"Iron Man leads Earth's mightiest heroes \u2014 Hulk, Captain America, Thor, Hawkeye, Black Widow and Falcon \u2014 against threats no single hero could overcome."}
+ {slug:"avengers-assemble",title:"Avengers Assemble",year:"2013",genre:"Animation \u00b7 Superhero Series",tag:"Family",img:"assets/avengers-assemble.jpg",alt:"Captain America in Marvel's Avengers Assemble animated series",yt:"30Gy8Q8wQMo",vid:"assets/trailers/avengers-assemble.mp4",date:"Now streaming",cast:"Adrian Pasdar, Fred Tatasciore, Roger Craig Smith, Travis Willingham",syn:"Iron Man leads Earth's mightiest heroes \u2014 Hulk, Captain America, Thor, Hawkeye, Black Widow and Falcon \u2014 against threats no single hero could overcome."},
+ {slug:"the-cat-in-the-hat",title:"The Cat in the Hat",year:"2026",genre:"Animation \u00b7 Family Comedy",tag:"Family",img:"assets/the-cat-in-the-hat.jpg",alt:"Thing One and Thing Two with their tall blue hair in The Cat in the Hat",yt:"jz8pLlPhSeY",vid:"assets/trailers/the-cat-in-the-hat.mp4",date:"In cinemas now",cast:"Bill Hader, Xochitl Gomez, Matt Berry",syn:"The Cat in the Hat brings his magical chaos to a new family in Warner Bros.' animated take on Dr. Seuss's classic, with Bill Hader as the Cat and Thing One and Thing Two along for the ride."},
+ {slug:"the-grinch",title:"The Grinch",year:"2018",genre:"Animation \u00b7 Family Comedy",tag:"Christmas",img:"assets/the-grinch.jpg",alt:"The Grinch scowling in a Whoville supermarket in The Grinch",yt:"vjnqABgxfO0",vid:"assets/trailers/the-grinch.mp4",date:"Now streaming",cast:"Benedict Cumberbatch, Rashida Jones, Kenan Thompson",syn:"The grumpy Grinch plots to steal Christmas from the cheerful Whos of Whoville \u2014 until little Cindy Lou Who's kindness threatens to grow his heart three sizes. Illumination's colourful take on Dr. Seuss."}
+];
+var SERIES = [
+ {slug:"scrubs",title:"Scrubs",year:"2026",genre:"Medical Comedy",tag:"New",img:"assets/scrubs.jpg",alt:"Zach Braff as J.D. back in scrubs at Sacred Heart in Scrubs",yt:"PYvHf75iiRw",vid:"assets/trailers/scrubs.mp4",date:"Season 2 streaming now",cast:"Zach Braff, Donald Faison, Sarah Chalke",syn:"J.D., Turk and Elliot have levelled up from interns to icons at Sacred Heart Hospital. In Season 2 of the revival they mentor a new generation of doctors while juggling hospital chaos, old friendships and their own next chapter."},
+ {slug:"the-kardashians",title:"The Kardashians",year:"2026",genre:"Reality",tag:"New",img:"assets/the-kardashians.jpg",alt:"Khlo\u00e9, Kylie, Kim and Kendall together in The Kardashians",yt:"R9caLB5MnKk",vid:"assets/trailers/the-kardashians.mp4",date:"Season 8 streaming now",cast:"Kim Kardashian, Khlo\u00e9 Kardashian, Kourtney Kardashian, Kendall Jenner, Kylie Jenner, Kris Jenner",syn:"The famous family opens the doors again for Season 8 \u2014 new businesses, new romances, family fallouts and headline-making moments, with Kim, Khlo\u00e9, Kourtney, Kendall, Kylie and Kris all back in front of the cameras."},
+ {slug:"wednesday",title:"Wednesday",year:"2025",genre:"Supernatural Comedy-Drama",tag:"Trending",img:"assets/wednesday.jpg",alt:"Wednesday Addams arriving at Nevermore Academy in Wednesday Season 2",yt:"03u4xyj0TH4",vid:"assets/trailers/wednesday.mp4",date:"Season 2 streaming now",cast:"Jenna Ortega, Emma Myers, Catherine Zeta-Jones",syn:"Wednesday Addams returns to Nevermore Academy, where a new mystery, fresh enemies and her growing psychic powers push her further than ever \u2014 with Enid, Morticia and the whole Addams clan drawn into the chaos."},
+ {slug:"fallout",title:"Fallout",year:"2025",genre:"Post-Apocalyptic Drama",tag:"Trending",img:"assets/fallout.jpg",alt:"The Ghoul in the wasteland in Fallout Season 2",yt:"6H4oq9NJDz8",vid:"assets/trailers/fallout.mp4",date:"Season 2 streaming now",cast:"Ella Purnell, Walton Goggins, Aaron Moten",syn:"Two hundred years after the bombs fell, vault dweller Lucy and the gunslinger Ghoul cross the wasteland towards New Vegas, where the secrets of Vault-Tec and Lucy's father are waiting. Prime Video's hit adaptation of the games returns."},
+ {slug:"the-body",title:"The Body",year:"2026",genre:"Teen Horror Drama",tag:"New",img:"assets/the-body.jpg",alt:"A Catholic school dance-team member in Netflix's The Body",yt:"wl7uj7n7DoY",vid:"assets/trailers/the-body.mp4",date:"Now streaming",cast:"Kristina Bogic, Sara Boustany, Geena Meszaros, Sofia Wylie",syn:"Halloween 2004: a Catholic school dance team's initiation ritual goes badly wrong when their newest member falls into a coma. As the girls begin reporting prophetic visions of her, panic and suspicion spread through their school and town in Quinn Shephard's eight-episode horror drama."},
+ {slug:"the-hunting-wives",title:"The Hunting Wives",year:"2026",genre:"Thriller Drama",tag:"New",img:"assets/the-hunting-wives.jpg",alt:"Two of the Hunting Wives with a rifle by a pickup truck in Season 2",yt:"Vhwp06fwk6k",vid:"assets/trailers/the-hunting-wives.mp4",date:"Season 2 streaming now",cast:"Brittany Snow, Malin \u00c5kerman",syn:"Sophie's move to small-town Texas pulled her into Margo's glamorous, gun-toting social circle \u2014 and a murder investigation. Season 2 raises the stakes as old secrets and new dangers close in on the Hunting Wives."}
 ];
 var PLANS = [
- {name:"Basic",price:"£19",per:"for 1 month",pop:false,feats:["All 25,000+ channels","60,000+ films & series","HD & 4K quality","Live sport included","1 connection"]},
- {name:"Standard",price:"£49",per:"for 6 months",pop:true,feats:["Everything in Basic","HD, 4K & 8K quality","PPV events included","Catch-up TV & EPG","Priority support"]},
- {name:"Premium",price:"£69",per:"for 1 year + 2 months FREE",pop:false,feats:["Everything in Standard","14 months for the price of 12","HD, 4K & 8K quality","PPV events included","Priority support"]},
- {name:"Ultimate",price:"£89",per:"for 1 year",pop:false,feats:["Everything in Premium","Best picture & fastest servers","Multi-room ready","PPV events included","VIP WhatsApp support"]}
+ {name:"Starter",price:"£20",per:"for 1 month",pop:false,feats:["All 25,000+ live channels","60,000+ films & series","Live sport included","HD & 4K quality","Works on Firestick, Smart TV & phone","EPG & catch-up TV","Free trial before you pay","7-day money-back guarantee","No contract, no auto-renewal"]},
+ {name:"Value",price:"£30",per:"for 3 months · just £10 a month",pop:false,feats:["Everything in Starter","HD, 4K & 8K quality","PPV events included","Live sport, movies & box sets","Works on all your devices","EPG & catch-up TV","Priority WhatsApp support","Free trial before you pay","7-day money-back guarantee"]},
+ {name:"Home Comfort",price:"£45",per:"for 6 months · just £7.50 a month",pop:true,feats:["Everything in Value","HD, 4K & 8K quality","PPV events included","Live sport, movies & box sets","Works on all your devices","EPG & catch-up TV","Priority WhatsApp support","Free trial before you pay","7-day money-back guarantee"]},
+ {name:"Premium",price:"£65",per:"for 12 months · just £5.42 a month",pop:false,feats:["Everything in Home Comfort","Best picture & fastest servers","Multi-room ready","PPV events included","Works on all your devices","EPG & catch-up TV","VIP WhatsApp support","Free trial before you pay","7-day money-back guarantee"]}
 ];
 var EVENTS = [
  {d:"11",m:"Fri · Dec 2026",t:"Tyson Fury vs Anthony Joshua",v:"Boxing · Principality Stadium, Cardiff · Main card 11:00pm GMT",img:"/assets/event-boxing.jpg",alt:"Boxing arena under spotlights — Tyson Fury vs Anthony Joshua"},
@@ -555,7 +582,7 @@ function renderCartoons(){
   var g=document.getElementById("cartoonGrid"); if(!g) return;
   g.innerHTML = CARTOONS.map(function(m){
     return '<article class="movie-card">'
-    +'<button class="poster" data-play="'+m.yt+'" aria-label="Play the official trailer for '+esc(m.title)+'">'
+    +'<button class="poster" data-play="'+(m.vid||m.yt)+'" aria-label="Play the official trailer for '+esc(m.title)+'">'
     +(m.tag?'<span class="newtag">'+m.tag.toUpperCase()+'</span>':'')
     +'<img src="'+m.img+'" alt="'+esc(m.alt)+'" loading="lazy" />'
     +'<span class="shine" aria-hidden="true"></span>'
@@ -564,6 +591,22 @@ function renderCartoons(){
     +'<div class="movie-body"><h3>'+esc(m.title)+'</h3>'
     +'<div class="movie-meta">'+m.year+' · '+esc(m.genre)+' · '+esc(m.date)+'</div>'
     +'<div class="movie-actions"><a class="btn sm" href="/movie/'+m.slug+'">Details &amp; Trailer</a><a class="btn sm ghost" href="https://www.youtube.com/watch?v='+m.yt+'" target="_blank" rel="noopener">Watch on YouTube</a></div>'
+    +'</div></article>';
+  }).join("");
+}
+function renderSeries(){
+  var g=document.getElementById("seriesGrid"); if(!g) return;
+  g.innerHTML = SERIES.map(function(m){
+    return '<article class="movie-card">'
+    +'<button class="poster" data-play="'+(m.vid||m.yt)+'" aria-label="Play the official trailer for '+esc(m.title)+'">'
+    +(m.tag?'<span class="newtag">'+m.tag.toUpperCase()+'</span>':'')
+    +'<img src="'+m.img+'" alt="'+esc(m.alt)+'" loading="lazy" />'
+    +'<span class="shine" aria-hidden="true"></span>'
+    +'<span class="playbtn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.8v16.4c0 .9 1 1.5 1.8 1L21 13a1.2 1.2  0 0 0 0-2L7.8 2.9C7 2.4 6 2.9 6 3.8z"/></svg></span>'
+    +'</button>'
+    +'<div class="movie-body"><h3>'+esc(m.title)+'</h3>'
+    +'<div class="movie-meta">'+m.year+' · '+esc(m.genre)+' · '+esc(m.date)+'</div>'
+    +'<div class="movie-actions"><a class="btn sm" href="/series/'+m.slug+'">Details &amp; Trailer</a><a class="btn sm ghost" href="https://www.youtube.com/watch?v='+m.yt+'" target="_blank" rel="noopener">Watch on YouTube</a></div>'
     +'</div></article>';
   }).join("");
 }
@@ -601,7 +644,7 @@ document.getElementById("waFloat").addEventListener("click",function(){
   window.open(WA+"?text="+encodeURIComponent("Hi StreamZone UK, I want to start my free trial"),"_blank");
 });
 var mt=document.getElementById("marqueeTrack"); if(mt){ mt.innerHTML += mt.innerHTML; }
-renderMovies(); renderCartoons(); renderPlans(); renderEvents();
+renderMovies(); renderSeries(); renderCartoons(); renderPlans(); renderEvents();
 </script>
 <script>
 addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true});
