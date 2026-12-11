@@ -59,5 +59,26 @@ header nav a:hover::after{transform:scaleX(1)}
 <h2>Contact StreamZone UK on WhatsApp</h2><div class="grid"><div class="card"><h3>WhatsApp Us</h3><p style="font-size:1.4rem;color:#fff"><strong>+44 7877 815180</strong></p><p>Free trials, plan claims &amp; support — every day.</p><a class="btn wa" href="https://wa.me/447877815180" target="_blank" rel="noopener">Chat on WhatsApp Now</a></div>
 <div class="card"><h3>Free Trial</h3><p style="font-size:1.4rem;color:#fff"><strong>Watch First, Pay Later</strong></p><p>Test every channel and film on your own TV — no card needed.</p><a class="btn" href="https://wa.me/447877815180?text=Hi%20StreamZone%20UK%2C%20I%20want%20to%20start%20my%20free%20trial" target="_blank" rel="noopener">Claim Your Free Trial</a></div></div>
 <p style="margin-top:20px">Message us to claim your free trial, choose your plan, or get help setting up on Firestick, Smart TV, Android or iOS. Tell us which device you use and which plan you are interested in, and we will get you watching in minutes.</p><p style="margin-top:20px"><span class="stars">★★★★★</span> <strong style="color:#fff">5.0 out of 5</strong> — rated by our customers · 7-day money-back guarantee on every plan.</p></div></main>
-<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
+<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>
+addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true});
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var target=scrollY,current=scrollY,raf=null;
+  function maxY(){return document.documentElement.scrollHeight-innerHeight}
+  function animate(){
+    current+=(target-current)*0.09;
+    if(Math.abs(target-current)<0.5){current=target;scrollTo({top:current,behavior:'instant'});raf=null;return}
+    scrollTo({top:current,behavior:'instant'});
+    raf=requestAnimationFrame(animate);
+  }
+  addEventListener('wheel',function(e){
+    if(e.ctrlKey)return;
+    e.preventDefault();
+    var d=e.deltaY*(e.deltaMode===1?33:1);
+    target=Math.max(0,Math.min(maxY(),target+d));
+    if(!raf){current=scrollY;raf=requestAnimationFrame(animate)}
+  },{passive:false});
+  addEventListener('scroll',function(){if(!raf){target=current=scrollY}},{passive:true});
+})();
+</script>
 </body></html>

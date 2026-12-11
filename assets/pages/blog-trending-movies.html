@@ -60,5 +60,26 @@ header nav a:hover::after{transform:scaleX(1)}
 <p><a href="/movie/dune-part-two" style="color:#E50914;font-weight:700">Dune: Part Two</a> — Paul Atreides' war for Arrakis, one of the most stunning films ever made for the big screen. <a href="/movie/the-batman" style="color:#E50914;font-weight:700">The Batman</a> — Robert Pattinson's rain-soaked Gotham detective story. <a href="/movie/top-gun-maverick" style="color:#E50914;font-weight:700">Top Gun: Maverick</a> — Tom Cruise's record-breaking return to the cockpit. And <a href="/movie/avatar-the-way-of-water" style="color:#E50914;font-weight:700">Avatar: The Way of Water</a> — James Cameron's underwater return to Pandora.</p>
 <h2>New Films Added Every Week</h2>
 <p>The Trending Now row on our home page is refreshed as new releases land, and the full library holds 60,000+ films &amp; series — so when the credits roll, your next film night is already waiting.</p><p style="margin-top:26px"><a class="btn" href="https://wa.me/447877815180?text=Hi%20StreamZone%20UK%2C%20I%20want%20to%20start%20my%20free%20trial" target="_blank" rel="noopener">Start Your Free Trial</a> <a class="btn wa" href="/blog">More Guides on the Blog</a></p></div></main>
-<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
+<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>
+addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true});
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var target=scrollY,current=scrollY,raf=null;
+  function maxY(){return document.documentElement.scrollHeight-innerHeight}
+  function animate(){
+    current+=(target-current)*0.09;
+    if(Math.abs(target-current)<0.5){current=target;scrollTo({top:current,behavior:'instant'});raf=null;return}
+    scrollTo({top:current,behavior:'instant'});
+    raf=requestAnimationFrame(animate);
+  }
+  addEventListener('wheel',function(e){
+    if(e.ctrlKey)return;
+    e.preventDefault();
+    var d=e.deltaY*(e.deltaMode===1?33:1);
+    target=Math.max(0,Math.min(maxY(),target+d));
+    if(!raf){current=scrollY;raf=requestAnimationFrame(animate)}
+  },{passive:false});
+  addEventListener('scroll',function(){if(!raf){target=current=scrollY}},{passive:true});
+})();
+</script>
 </body></html>

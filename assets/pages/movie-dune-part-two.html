@@ -62,5 +62,26 @@ header nav a:hover::after{transform:scaleX(1)}
 <h2>About This Film</h2><p>Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.</p><p><strong style="color:#fff">Starring:</strong> Timothée Chalamet, Zendaya, Austin Butler, Florence Pugh</p>
 <p><a class="btn" href="https://wa.me/447877815180?text=Hi%20StreamZone%20UK%2C%20I%20want%20to%20start%20my%20free%20trial" target="_blank" rel="noopener">Start Your Free Trial</a> &nbsp; <a class="btn" href="/pricing" style="background:#262626">See Plans &amp; Prices</a></p>
 <p>Trailer: official studio trailer, embedded from YouTube. Watch Dune: Part Two and thousands more films with StreamZone UK.</p></div></main>
-<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
+<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>
+addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true});
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var target=scrollY,current=scrollY,raf=null;
+  function maxY(){return document.documentElement.scrollHeight-innerHeight}
+  function animate(){
+    current+=(target-current)*0.09;
+    if(Math.abs(target-current)<0.5){current=target;scrollTo({top:current,behavior:'instant'});raf=null;return}
+    scrollTo({top:current,behavior:'instant'});
+    raf=requestAnimationFrame(animate);
+  }
+  addEventListener('wheel',function(e){
+    if(e.ctrlKey)return;
+    e.preventDefault();
+    var d=e.deltaY*(e.deltaMode===1?33:1);
+    target=Math.max(0,Math.min(maxY(),target+d));
+    if(!raf){current=scrollY;raf=requestAnimationFrame(animate)}
+  },{passive:false});
+  addEventListener('scroll',function(){if(!raf){target=current=scrollY}},{passive:true});
+})();
+</script>
 </body></html>

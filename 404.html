@@ -38,5 +38,26 @@ header nav a:hover::after{transform:scaleX(1)}
 </style></head>
 <body><header><div class="wrap hin"><a class="logo" href="/">STREAM<b>ZONE</b> UK</a><nav><a href="/">Home</a><a href="/firestick-subscription-uk">Firestick Subscription UK</a><a href="/pricing">Pricing</a><a href="/setup">Setup Guide</a><a href="/services">Services</a><a href="/sports">Sports</a><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></nav></div></header>
 <main><div class="wrap"><h1>404 — Page Not Found</h1><p>Sorry, that page does not exist on StreamZone UK. Head back home for live sport, films and series — or jump straight to our plans.</p><div class="ctas"><a class="btn" href="/">Back to Home</a><a class="btn ghost" href="/pricing">See Plans &amp; Prices</a></div></div></main>
-<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
+<footer><div class="wrap">© 2026 StreamZone UK · Rated <span class="stars">★★★★★</span> 5.0 out of 5 · 7-day money-back guarantee · WhatsApp: +44 7877 815180</div></footer><script>
+addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true});
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var target=scrollY,current=scrollY,raf=null;
+  function maxY(){return document.documentElement.scrollHeight-innerHeight}
+  function animate(){
+    current+=(target-current)*0.09;
+    if(Math.abs(target-current)<0.5){current=target;scrollTo({top:current,behavior:'instant'});raf=null;return}
+    scrollTo({top:current,behavior:'instant'});
+    raf=requestAnimationFrame(animate);
+  }
+  addEventListener('wheel',function(e){
+    if(e.ctrlKey)return;
+    e.preventDefault();
+    var d=e.deltaY*(e.deltaMode===1?33:1);
+    target=Math.max(0,Math.min(maxY(),target+d));
+    if(!raf){current=scrollY;raf=requestAnimationFrame(animate)}
+  },{passive:false});
+  addEventListener('scroll',function(){if(!raf){target=current=scrollY}},{passive:true});
+})();
+</script>
 </body></html>

@@ -598,6 +598,27 @@ document.getElementById("waFloat").addEventListener("click",function(){
 var mt=document.getElementById("marqueeTrack"); if(mt){ mt.innerHTML += mt.innerHTML; }
 renderMovies(); renderCartoons(); renderPlans(); renderEvents();
 </script>
-<script>addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true})</script>
+<script>
+addEventListener('scroll',function(){var h=document.querySelector('header');if(h)h.classList.toggle('pill',scrollY>40)},{passive:true});
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var target=scrollY,current=scrollY,raf=null;
+  function maxY(){return document.documentElement.scrollHeight-innerHeight}
+  function animate(){
+    current+=(target-current)*0.09;
+    if(Math.abs(target-current)<0.5){current=target;scrollTo({top:current,behavior:'instant'});raf=null;return}
+    scrollTo({top:current,behavior:'instant'});
+    raf=requestAnimationFrame(animate);
+  }
+  addEventListener('wheel',function(e){
+    if(e.ctrlKey)return;
+    e.preventDefault();
+    var d=e.deltaY*(e.deltaMode===1?33:1);
+    target=Math.max(0,Math.min(maxY(),target+d));
+    if(!raf){current=scrollY;raf=requestAnimationFrame(animate)}
+  },{passive:false});
+  addEventListener('scroll',function(){if(!raf){target=current=scrollY}},{passive:true});
+})();
+</script>
 </body>
 </html>
