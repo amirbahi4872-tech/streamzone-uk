@@ -80,12 +80,12 @@ nav.mainnav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 nav.mainnav a{color:var(--muted);padding:10px 13px;border-radius:8px;font-weight:600;font-size:.98rem;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 nav.mainnav a:hover{color:#fff}
 nav.mainnav a[aria-current="page"]{color:#fff;box-shadow:inset 0 -3px 0 var(--red)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--red);color:#fff;border:0;border-radius:8px;padding:13px 24px;font-weight:800;font-size:1rem;cursor:pointer;text-decoration:none;transition:background .18s,transform .18s;min-height:48px}
-.btn:hover{background:var(--red-d);transform:translateY(-1px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--red);color:#fff;border:0;border-radius:8px;padding:13px 24px;font-weight:800;font-size:1rem;cursor:pointer;text-decoration:none;transition:background .18s,transform .18s,box-shadow .18s;min-height:48px}
+.btn:hover{background:var(--red-d);transform:translateY(-1px);box-shadow:0 0 18px rgba(229,9,20,.8),0 0 44px rgba(229,9,20,.45)}
 .btn.ghost{background:rgba(255,255,255,.14);color:#fff}
-.btn.ghost:hover{background:rgba(255,255,255,.24)}
+.btn.ghost:hover{background:rgba(255,255,255,.24);box-shadow:none}
 .btn.wa{background:var(--green);color:#08130c}
-.btn.wa:hover{background:#1eb856}
+.btn.wa:hover{background:#1eb856;box-shadow:none}
 .btn.sm{padding:10px 16px;min-height:44px;font-size:.95rem}
 .header-cta{margin-left:6px}
 .menu-btn{display:none;margin-left:auto;background:#222;border:1px solid #3a3a3a;color:#fff;border-radius:8px;padding:10px 14px;cursor:pointer;font-weight:700}
