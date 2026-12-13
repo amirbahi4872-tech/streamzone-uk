@@ -494,6 +494,106 @@
       "source": "/series/the-hunting-wives/",
       "destination": "/series/the-hunting-wives",
       "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-how-much-is-a-firestick-subscription.html",
+      "destination": "/blog/how-much-is-a-firestick-subscription",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-much-is-a-firestick-subscription/",
+      "destination": "/blog/how-much-is-a-firestick-subscription",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-firestick-subscription-vs-sky.html",
+      "destination": "/blog/firestick-subscription-vs-sky",
+      "permanent": true
+    },
+    {
+      "source": "/blog/firestick-subscription-vs-sky/",
+      "destination": "/blog/firestick-subscription-vs-sky",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-watch-premier-league-on-firestick.html",
+      "destination": "/blog/watch-premier-league-on-firestick",
+      "permanent": true
+    },
+    {
+      "source": "/blog/watch-premier-league-on-firestick/",
+      "destination": "/blog/watch-premier-league-on-firestick",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-sky-glass-firestick-subscription.html",
+      "destination": "/blog/sky-glass-firestick-subscription",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sky-glass-firestick-subscription/",
+      "destination": "/blog/sky-glass-firestick-subscription",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-best-firestick-subscription-apps.html",
+      "destination": "/blog/best-firestick-subscription-apps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-firestick-subscription-apps/",
+      "destination": "/blog/best-firestick-subscription-apps",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-firestick-4k-vs-4k-max.html",
+      "destination": "/blog/firestick-4k-vs-4k-max",
+      "permanent": true
+    },
+    {
+      "source": "/blog/firestick-4k-vs-4k-max/",
+      "destination": "/blog/firestick-4k-vs-4k-max",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-firestick-subscription-free-trial.html",
+      "destination": "/blog/firestick-subscription-free-trial",
+      "permanent": true
+    },
+    {
+      "source": "/blog/firestick-subscription-free-trial/",
+      "destination": "/blog/firestick-subscription-free-trial",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-watch-live-sports-without-contract.html",
+      "destination": "/blog/watch-live-sports-without-contract",
+      "permanent": true
+    },
+    {
+      "source": "/blog/watch-live-sports-without-contract/",
+      "destination": "/blog/watch-live-sports-without-contract",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-firestick-subscription-for-families.html",
+      "destination": "/blog/firestick-subscription-for-families",
+      "permanent": true
+    },
+    {
+      "source": "/blog/firestick-subscription-for-families/",
+      "destination": "/blog/firestick-subscription-for-families",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/blog-best-movies-and-series-to-watch-this-winter.html",
+      "destination": "/blog/best-movies-and-series-to-watch-this-winter",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-movies-and-series-to-watch-this-winter/",
+      "destination": "/blog/best-movies-and-series-to-watch-this-winter",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -684,6 +784,46 @@
     {
       "source": "/series/the-hunting-wives",
       "destination": "/assets/pages/series-the-hunting-wives.html"
+    },
+    {
+      "source": "/blog/how-much-is-a-firestick-subscription",
+      "destination": "/assets/pages/blog-how-much-is-a-firestick-subscription.html"
+    },
+    {
+      "source": "/blog/firestick-subscription-vs-sky",
+      "destination": "/assets/pages/blog-firestick-subscription-vs-sky.html"
+    },
+    {
+      "source": "/blog/watch-premier-league-on-firestick",
+      "destination": "/assets/pages/blog-watch-premier-league-on-firestick.html"
+    },
+    {
+      "source": "/blog/sky-glass-firestick-subscription",
+      "destination": "/assets/pages/blog-sky-glass-firestick-subscription.html"
+    },
+    {
+      "source": "/blog/best-firestick-subscription-apps",
+      "destination": "/assets/pages/blog-best-firestick-subscription-apps.html"
+    },
+    {
+      "source": "/blog/firestick-4k-vs-4k-max",
+      "destination": "/assets/pages/blog-firestick-4k-vs-4k-max.html"
+    },
+    {
+      "source": "/blog/firestick-subscription-free-trial",
+      "destination": "/assets/pages/blog-firestick-subscription-free-trial.html"
+    },
+    {
+      "source": "/blog/watch-live-sports-without-contract",
+      "destination": "/assets/pages/blog-watch-live-sports-without-contract.html"
+    },
+    {
+      "source": "/blog/firestick-subscription-for-families",
+      "destination": "/assets/pages/blog-firestick-subscription-for-families.html"
+    },
+    {
+      "source": "/blog/best-movies-and-series-to-watch-this-winter",
+      "destination": "/assets/pages/blog-best-movies-and-series-to-watch-this-winter.html"
     },
     {
       "source": "/sitemap.xml",
