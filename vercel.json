@@ -594,6 +594,26 @@
       "source": "/blog/best-movies-and-series-to-watch-this-winter/",
       "destination": "/blog/best-movies-and-series-to-watch-this-winter",
       "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-the-man-with-the-bag.html",
+      "destination": "/movie/the-man-with-the-bag",
+      "permanent": true
+    },
+    {
+      "source": "/movie/the-man-with-the-bag/",
+      "destination": "/movie/the-man-with-the-bag",
+      "permanent": true
+    },
+    {
+      "source": "/assets/pages/movie-clashing-through-the-snow.html",
+      "destination": "/movie/clashing-through-the-snow",
+      "permanent": true
+    },
+    {
+      "source": "/movie/clashing-through-the-snow/",
+      "destination": "/movie/clashing-through-the-snow",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -824,6 +844,14 @@
     {
       "source": "/blog/best-movies-and-series-to-watch-this-winter",
       "destination": "/assets/pages/blog-best-movies-and-series-to-watch-this-winter.html"
+    },
+    {
+      "source": "/movie/the-man-with-the-bag",
+      "destination": "/assets/pages/movie-the-man-with-the-bag.html"
+    },
+    {
+      "source": "/movie/clashing-through-the-snow",
+      "destination": "/assets/pages/movie-clashing-through-the-snow.html"
     },
     {
       "source": "/sitemap.xml",
