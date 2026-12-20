@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/pricing.html",
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
       "source": "/blog/how-to-fix-iptv-buffering",
       "destination": "/blog/how-to-fix-firestick-subscription-buffering",
       "permanent": true
